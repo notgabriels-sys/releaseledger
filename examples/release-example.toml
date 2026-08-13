@@ -1,0 +1,18 @@
+[release]
+artist = "Example Artist"
+title = "Example Release"
+catalog_number = "EX001"
+label = "Example Label"
+release_date = "2026-08-13"
+kind = "EP"
+
+[[tracks]]
+number = 1
+title = "Opening Signal"
+duration = "05:42"
+isrc = "USABC2600001"
+
+[[tracks]]
+number = 2
+title = "Closing Signal"
+duration = "07:05"
