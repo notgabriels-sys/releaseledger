@@ -12,6 +12,7 @@ from .models import Release
 from .render import (
     render_manifest,
     render_platform_checklist,
+    render_release_evidence_html,
     render_release_markdown,
     render_tracks_csv,
 )
@@ -65,6 +66,7 @@ def build_dossier(release: Release, source: str | Path, output: str | Path) -> B
     filenames = (
         "PLATFORM_CHECKLIST.md",
         "RELEASE.md",
+        "RELEASE_EVIDENCE.html",
         "manifest.json",
         "tracks.csv",
     )
@@ -72,6 +74,9 @@ def build_dossier(release: Release, source: str | Path, output: str | Path) -> B
     try:
         (temporary_path / "RELEASE.md").write_text(
             render_release_markdown(release), encoding="utf-8"
+        )
+        (temporary_path / "RELEASE_EVIDENCE.html").write_text(
+            render_release_evidence_html(release), encoding="utf-8"
         )
         (temporary_path / "tracks.csv").write_text(
             render_tracks_csv(release), encoding="utf-8", newline=""
