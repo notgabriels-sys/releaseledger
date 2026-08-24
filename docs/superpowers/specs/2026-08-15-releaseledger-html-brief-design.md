@@ -38,9 +38,9 @@ The document will contain:
   notification, release action, or release-status lookup.
 - No new validation rule, metadata field, platform requirement, audio check,
   artwork check, rights claim, ISRC verification, or delivery claim.
-- No automatic coupling to Mastergate, Coverforge, Handoffpack, or an external
-  account. The generated document remains an ordinary portable file that can
-  later be included in an explicitly declared Handoffpack inventory.
+- No automatic coupling to another local tool or external account. The
+  generated document remains an ordinary portable file that can later be
+  included in an explicitly declared handoff inventory.
 
 ## Safety and evidence boundary
 

@@ -82,3 +82,12 @@ isrc = "USABC2600001"       # optional: CCXXXYYNNNNN
 
 The project intentionally has no runtime dependencies outside Python 3.11+
 and the standard library.
+
+---
+
+<!-- catalog-footer -->
+Part of **Gabriel Tools + Code** — a public catalog of audio products, studio utilities, design systems, software and repositories by Gabriel García Alonso:
+
+**[Open the full catalog →](https://gabriel-tools-and-code.notgabriels960914.chatgpt.site)**
+
+Related free tools: [theme-contrast](https://github.com/notgabriels-sys/theme-contrast) · [htmlshot](https://github.com/notgabriels-sys/htmlshot) · [50 dark themes for Claude Code](https://github.com/notgabriels-sys/claude-code-50-dark-themes).
