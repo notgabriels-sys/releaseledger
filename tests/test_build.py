@@ -43,6 +43,7 @@ duration = "07:05"
     assert [path.name for path in result.files] == [
         "PLATFORM_CHECKLIST.md",
         "RELEASE.md",
+        "RELEASE_EVIDENCE.html",
         "manifest.json",
         "tracks.csv",
     ]
@@ -71,6 +72,13 @@ duration = "07:05"
         "\n"
         "This dossier records locally declared metadata only. It does not prove technical QC, portal saves, uploads, processing, publication, or public availability.\n"
     )
+
+    evidence_html = (output / "RELEASE_EVIDENCE.html").read_text(encoding="utf-8")
+    assert "DECLARED METADATA INTERNALLY CONSISTENT" in evidence_html
+    assert "Opening Signal" in evidence_html
+    assert "Technical QC" in evidence_html
+    assert "does not prove technical QC, portal saves, uploads, processing, publication, or public availability" in evidence_html
+    assert str(source.parent) not in evidence_html
 
     with (output / "tracks.csv").open(newline="", encoding="utf-8") as handle:
         rows = list(csv.DictReader(handle))
@@ -108,6 +116,7 @@ duration = "07:05"
     assert manifest["files"] == [
         "PLATFORM_CHECKLIST.md",
         "RELEASE.md",
+        "RELEASE_EVIDENCE.html",
         "manifest.json",
         "tracks.csv",
     ]

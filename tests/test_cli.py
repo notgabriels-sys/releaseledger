@@ -54,6 +54,7 @@ def test_build_creates_the_dossier_after_a_successful_check(write_release, tmp_p
     assert captured.err == ""
     assert captured.out == f"Built release dossier: {output}\n"
     assert (output / "RELEASE.md").is_file()
+    assert (output / "RELEASE_EVIDENCE.html").is_file()
     assert (output / "tracks.csv").is_file()
     assert (output / "manifest.json").is_file()
     assert (output / "PLATFORM_CHECKLIST.md").is_file()

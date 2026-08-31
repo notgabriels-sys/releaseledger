@@ -42,6 +42,8 @@ releaseledger build examples/release-example.toml --output ./delivery/example-re
 and creates these files only after validation succeeds:
 
 - `RELEASE.md` - readable declared-metadata dossier.
+- `RELEASE_EVIDENCE.html` - self-contained, browser-readable offline brief for
+  reviewing the declared metadata and its unverified external gates.
 - `tracks.csv` - one canonical track row per line.
 - `manifest.json` - source fingerprint and machine-readable metadata.
 - `PLATFORM_CHECKLIST.md` - blank external-evidence log.
@@ -49,6 +51,10 @@ and creates these files only after validation succeeds:
 The generated checklist begins with all gates marked `UNVERIFIED`. A successful
 local check proves internal consistency, not technical QC, saved portal fields,
 uploads, processing, publication, or public availability.
+
+`RELEASE_EVIDENCE.html` is static and self-contained: it has no external
+assets, scripts, analytics, or platform connection. It is a review aid, not
+evidence that a release exists outside the declared local metadata.
 
 ## Input format
 
